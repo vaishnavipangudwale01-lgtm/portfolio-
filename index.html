@@ -1,0 +1,335 @@
+<html>
+
+<head>
+    <title>Portfolio</title>
+
+</head>
+
+<style>
+    * {
+        margin: 0px;
+    }
+
+    body {
+        background-color: rgb(0, 0, 0);
+        width: 100%;
+    }
+
+    .header {
+        float: center;
+        width: 100%;
+        height: 50px;
+        display: flex;
+        gap: 500px;
+        padding: 5px;
+        background-color: aliceblue;
+        border-radius: 4px;
+        margin-top: 20px;
+    }
+
+    .info {
+        background-image: url('green_background.jpeg');
+        box-shadow: 0 0 15px white;
+        background-repeat: no-repeat;
+        background-size: cover;
+        text-align: center;
+        float: center;
+        margin: auto;
+        width: 1500px;
+    }
+
+    .info img {
+        width: 250px;
+        height: 300px;
+    }
+
+    .name {
+        font-size: 15px;
+        color: black;
+    }
+
+    .about_me {
+        display: flex;
+        gap: auto;
+        float: center;
+        margin: auto;
+        background-color: #000000;
+        box-shadow: 0 0 15px #f4f2f2;
+
+    }
+
+    .about_me img {
+        border-radius: 10px;
+        transition: all 0.3s ease;
+    }
+
+    .about_me img:hover {
+        box-shadow: 0 0 15px #fbfffe;
+        transform: scale(1.03);
+    }
+
+    nav {
+        margin-left: 20px;
+    }
+
+     nav a {
+        display: block;
+        gap: 20px;
+        color: #060505;
+        margin-left: 25px;
+        text-decoration: none;
+        font-size: 30px;
+        font-weight: 600;
+        transition: 0.3s;
+        float: right;
+    }
+
+     nav a:after {
+        content: "";
+        width: 0%;
+        height: 2px;
+        background: #1d7869;
+        left: 0;
+        bottom: -5px;
+        transition: 0.3s;
+    }
+
+     nav a:hover::after {
+
+        width: 100%;
+    }
+
+     nav a:hover {
+        color: #60a08d;
+        text-decoration: underline;
+    }
+
+    h2 {
+
+        color: aliceblue;
+    }
+    a{
+        color:#000000
+    }
+
+    .section {
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        padding: 80px;
+        text-align: center;
+        float: center;
+        margin-top: 0;
+    }
+
+    .I {
+        width: 65%;
+        height: 480px;
+        padding: 20px;
+        background-color: rgba(0, 0, 0, 0.612);
+        transition: all 0.3s ease;
+        border-radius: 10px;
+
+    }
+
+    .I:hover {
+        box-shadow: 0 0 15px #f4f2f2;
+        transform: scale(1.01);
+
+    }
+
+    .skill {
+        width: 100%;
+        height: 500px;
+        margin: auto;
+        padding: 30px;
+        background-color: #000000;
+        box-shadow: 0 0 15px #fbfffe;
+        border-radius: 12px;
+        color: #f4f2f2;
+        font-family: Times New Roman;
+        font-size: 19px;
+
+    }
+
+    .skill img {
+        margin: auto;
+        float: center;
+        width: 25%;
+        height: 50%;
+        box-shadow: 0 0 5px white;
+        border-radius: 10px;
+    }
+
+    .project {
+        width: 100%;
+        height: 540px;
+        margin: auto;
+        padding: 30px;
+        background-color: #000000;
+        box-shadow: 0 0 15px #fbfffe;
+        border-radius: 12px;
+        color: #f4f2f2;
+        font-family: Times New Roman;
+        font-size: 18px;
+    }
+
+    .project img {
+        margin: auto;
+        float: center;
+        width: 25%;
+        height: 50%;
+        box-shadow: 0 0 5px white;
+        border-radius: 10px;
+    }
+
+    .contact {
+        width: 100%;
+        height: 500px;
+        margin: auto;
+        padding: 30px;
+        background-color: #000000;
+        box-shadow: 0 0 15px #fbfffe;
+        border-radius: 12px;
+        color: #f4f2f2;
+        font-family: Times New Roman;
+        font-size: 18px;
+    }
+
+    .contact img {
+        margin: auto;
+        float: center;
+        width: 25%;
+        height: 50%;
+        box-shadow: 0 0 5px white;
+        border-radius: 10px;
+    }
+</style>
+
+<body>
+    <div class="header">
+
+        <div class="name" style="color:rgb(5, 6, 6); margin-left:40px">
+            <h1 style="color: #060505;">Vaishnavi Pangudwale </h1>
+        </div>
+
+        <nav>
+            <a href="#contact">contact</a>
+            <a href="#goal">Goal</a>
+            <a href="#project">Project</a>
+            <a href="#skill">Skill</a>
+            <a href="#about me">About me</a>
+            <a href="#home">Home</a>
+
+        </nav>
+    </div>
+
+    <section id="home" class="section">
+        <div class="info" style="width: 100%; height: 500px;">
+            <img src="girl.png"><br>
+            <h1 style="color:aliceblue ; font-size: 38px;"> Hi, I am <br>Vaishnavi</h1>
+
+        </div>
+    </section>
+
+    <section id="about me" class="section">
+        <div class="about_me">
+            <br>
+            <div style="margin-top: 12px;">
+                <img src="vaishnavi.JPEG" style="width:80%; height:90%; ">
+            </div>
+            <div class="I">
+
+                <br><br><br><br>
+                <h1 style="color: #69a392; font-size: 45px; margin-top: 12px;">
+                    About Me
+                </h1><br>
+
+                <h2 style="font-size: 28px; font-family: 'Times New Roman', Times, serif;">
+                    I am a Student, currently pursuing my study in Goverment Polytechnic, Solapur in the branch of
+                    Computer Tecnology.
+                    I am a hardworking and dedicated person who always tries to learn new things and improve my skills.
+                    I have good communication skills and<br> I enjoy working both independently and as part of a team.
+                </h2>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="skill" class="section">
+        <div class="skill">
+            <div>
+                <center>
+                    <h1 style="color:#60a08d;">My Skills</h1>
+                    <br>
+                    <img src="skills.JPEG">
+                    <br><br><br>
+
+                    <h2> I have basic technical skills in programming and web development. I am familiar with
+                        languages like C, HTML, and CSS. I can create simple web pages and
+                        understand basic coding concepts.
+                        I am a quick learner and always ready to learn new technologies. I have
+                        problem-solving ability and can work well both individually and in a team.
+                    </h2>
+                </center>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="project" class="section">
+        <div class="project">
+
+            <center>
+                <div>
+                    <h1 style="color:#60a08d;">Project</h1>
+                    <br>
+                    <img src="mp_WPD.png.png">
+                    <br><br><br>
+                    <h2>The Hotel Booking Website project is a simple web application that provides information about
+                        hotel services.
+                        It helps users explore offers, rooms, facilities, and location easily.
+                        The website is developed using HTML and CSS with a clean and attractive design.
+                        This project improved our web designing skills and understanding of website structure. be added.
+                        Overall, it is a useful project for learning basic web development.
+                <br><br>Link: 
+                <a href="https://vaishnavipangudwale01-lgtm.github.io/WPD-micro-project-hotel-booking/" style="color: aliceblue;">Project</a>
+                </h2>
+                    </div>
+        </div>
+        </center>
+    </section>
+
+    <section id="project" class="section">
+        <div class="project">
+
+            <center>
+                <div>
+                    <h1 style="color:#60a08d;">Goal</h1>
+                    <br>
+                    <img src="female-web_developer.AVIF">
+                    <br><br><br>
+                    <h2>My Goals
+
+                        I aim to become a skilled full-stack developer and build modern, user-friendly websites that
+                        solve real-world problems. As a diploma student, my current focus is on strengthening my
+                        fundamentals in HTML, CSS, and programming.</h2>
+                </div>
+        </div>
+        </center>
+    </section>
+
+
+    <section id="contact" class="section">
+        <div class="contact" style="width: 100%; height: 500px;">
+
+            <center>
+                <div>
+                    <h1 style="color:#ffffff;">Contact</h1>
+                    <br>
+                    <img src="contact.JPEG">
+                    <br><br><br>
+                    <h2>📞Mobile no: 7410583641</h2>
+                    <h3> 📧 vaishnavipangudwale01@gmail.com</h3>
+    </section>
+</body>
